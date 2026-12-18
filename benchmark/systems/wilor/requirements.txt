@@ -1,0 +1,13 @@
+torch>=2.0
+torchvision
+timm
+einops
+roma
+smplx==0.1.28
+ultralytics
+huggingface-hub
+opencv-python
+Pillow
+numpy
+tqdm
+wilor-mini @ git+https://github.com/warmshao/WiLoR-mini

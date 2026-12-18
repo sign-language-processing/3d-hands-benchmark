@@ -115,6 +115,7 @@ Ideally, you should also include code to reproduce your submission in your submi
 |mediapipe/v0.8.11|48|20897±714|5089|
 |mediapipe/v0.9.3.0|48|20897±714|5089|
 |mediapipe/v0.10.3|48|20897±714|5089|
+|wilor/wilor_final|16|14699±1240|4524|
 
 
 ## Cite
