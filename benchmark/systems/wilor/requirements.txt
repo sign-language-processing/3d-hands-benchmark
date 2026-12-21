@@ -1,0 +1,8 @@
+torch
+huggingface-hub
+opencv-python
+Pillow
+numpy
+scipy
+smplx
+git+https://github.com/warmshao/WiLoR-mini.git

@@ -115,6 +115,9 @@ Ideally, you should also include code to reproduce your submission in your submi
 |mediapipe/v0.8.11|48|20897±714|5089|
 |mediapipe/v0.9.3.0|48|20897±714|5089|
 |mediapipe/v0.10.3|48|20897±714|5089|
+|wilor/cvpr2025|3|13946±145|0\*|
+
+*\*WiLoR outputs metric 3D keypoints in meters (~0.095 m palm) rather than pixel coordinates; scaled to MACE's 200-unit palm scale, CCE ≈ 146.*
 
 
 ## Cite
